@@ -1,0 +1,5 @@
+# Private planning notes: never pushed
+private/
+_site/
+.jekyll-cache/
+.DS_Store

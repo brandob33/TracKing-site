@@ -1,0 +1,6 @@
+title: TracKing
+description: The track & field coaching app. Time every group from one phone, log workouts, see athlete analytics and run team chat.
+url: https://trackingreps.com
+exclude:
+  - README.md
+  - private/

@@ -1,0 +1,442 @@
+---
+layout: null
+description: TracKing is the track & field coaching app. Time every group from one phone, log every workout, see athlete analytics, and keep the team together in one chat.
+---
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include header.html %}
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">For track &amp; field coaches</span>
+        <h1>Run the whole track from <span class="accent">one phone.</span></h1>
+        <p class="sub">Your stopwatch, clipboard and team chat, in one app.</p>
+        <p class="lead">Time every group you have on the track at once, start rest with a tap, and get every athlete their times the moment they cross the line.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#beta">Join the beta</a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="hero-note">Free for up to 5 athletes. Coaches pay, athletes never do. iPhone app.</p>
+      </div>
+
+      <div class="phone" aria-label="TracKing Track Board timing several groups at once" role="img">
+        <div class="screen">
+          <div class="island"></div>
+          <div class="screen-title"><strong>Track Board</strong><span>Tue · 4 groups</span></div>
+
+          <div class="card" style="--lane:#0064A4">
+            <div class="card-top"><span class="card-group">Men's short sprints</span><span class="card-rep">Rep 3 of 6 · 150m</span></div>
+            <div class="clock" data-run="17.2">17<small>.2</small></div>
+            <div class="chips"><span class="chip done">Jordan 17.82</span><span class="chip done">Marcus 18.05</span><span class="chip">Eli</span><span class="chip">Andre</span></div>
+          </div>
+
+          <div class="card" style="--lane:#E8822A">
+            <div class="card-top"><span class="card-group">Women's long sprints</span><span class="card-rep">Rest · next 300m</span></div>
+            <div class="clock rest" data-rest="134">2:14</div>
+            <div class="restbar"><i></i></div>
+          </div>
+
+          <div class="card" style="--lane:#1B3D6D">
+            <div class="card-top"><span class="card-group">Distance</span><span class="card-rep">Rep 2 of 5 · 1000m</span></div>
+            <div class="clock" data-run="168.3">2:48<small>.3</small></div>
+            <div class="chips"><span class="chip">Sam</span><span class="chip">Riley</span><span class="chip">Noah</span><span class="chip">Ava</span><span class="chip">Mia</span></div>
+          </div>
+
+          <div class="card" style="--lane:#2E9D5B">
+            <div class="card-top"><span class="card-group">Women's short sprints</span><span class="card-rep">Up next · 4×60m</span></div>
+            <div class="chips" style="margin-top:8px"><span class="chip go">GO</span><span class="chip">Kayla</span><span class="chip">Tess</span><span class="chip">Bri</span></div>
+          </div>
+
+          <div class="tabbar"><span>Today</span><span class="on">Workout</span><span>Results</span><span>Chat</span><span>Profile</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="lanes" aria-hidden="true"></div>
+  </section>
+
+  <!-- Built for -->
+  <div class="built-for">
+    <div class="wrap">
+      <strong>Built for</strong>
+      <span>High schools</span><span>Clubs</span><span>Colleges</span><span>Private coaches</span><span>Every running event group</span>
+    </div>
+  </div>
+
+  <!-- Problem -->
+  <section class="problem">
+    <div class="wrap reveal">
+      <span class="eyebrow">The old way</span>
+      <h2>No more carrying three stopwatches to get rest.</h2>
+      <p class="lead" style="margin:0 auto">One phone for it all. Every group, every rep and every rest, on one screen.</p>
+      <div class="pains">
+        <span class="pain">3 stopwatches</span>
+        <span class="pain">Clipboard</span>
+        <span class="pain">Spreadsheet</span>
+        <span class="pain">Group text</span>
+        <span class="pain win">One phone</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="soft" id="how">
+    <div class="wrap center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Time every group. Miss nothing.</h2>
+      <p class="lead">From the plan you write to the times your athletes see, it all lives in one place.</p>
+      <div class="steps" style="text-align:left">
+        <div class="step"><h3>Plan the week</h3><p>Build workouts in the app, or upload the plan you already write and TracKing sets up the week for you.</p></div>
+        <div class="step"><h3>Time it on the Track Board</h3><p>Run as many groups as you've got at once. Tap each athlete at the finish, and rest starts on its own.</p></div>
+        <div class="step"><h3>Athletes see it instantly</h3><p>Times, bests, progress and team messages show up on every athlete's phone. No retyping, ever.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="wrap">
+
+      <!-- Track Board -->
+      <div class="feature reveal">
+        <div class="feature-copy">
+          <span class="eyebrow">Track Board timing</span>
+          <h2>As many groups as you've got. One screen.</h2>
+          <p class="lead">Short sprints on the curve, long sprints on rest, distance on the back straight. TracKing keeps every clock running so you can coach instead of juggling.</p>
+          <ul>
+            <li>Start, finish and split every group you're running at the same time</li>
+            <li>Tap each athlete as they finish and the time lands on the right name</li>
+            <li>Rest starts the second a rep ends, with a countdown on every card</li>
+            <li>Focus mode puts one group full screen when it matters most</li>
+            <li>Works with no signal at the track and syncs when you're back online</li>
+          </ul>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="panel-title"><span>Today's practice</span><span>4 groups live</span></div>
+          <div class="log-row"><div><b>Men's short sprints</b><span>6×150m · rep 3 running</span></div><div class="times" style="color:var(--blue)">17.2</div></div>
+          <div class="log-row"><div><b>Women's long sprints</b><span>3×300m · resting</span></div><div class="times" style="color:var(--rest)">2:14</div></div>
+          <div class="log-row"><div><b>Distance</b><span>5×1000m · rep 2 running</span></div><div class="times" style="color:var(--blue)">2:48.3</div></div>
+          <div class="log-row"><div><b>Hurdles</b><span>8×hurdle starts · done</span></div><div class="times" style="color:var(--go)">Done</div></div>
+          <div class="log-row"><div><b>Women's short sprints</b><span>4×60m · up next</span></div><div class="times">Ready</div></div>
+        </div>
+      </div>
+
+      <!-- Workout log -->
+      <div class="feature flip reveal">
+        <div class="feature-copy">
+          <span class="eyebrow">Workout log</span>
+          <h2>Every rep, saved where it belongs.</h2>
+          <p class="lead">The plan, the times and the results stay together, so last week's workout is always one tap away.</p>
+          <ul>
+            <li>Plan the week on a week strip, with the full month a tap away</li>
+            <li>Every time is saved to the right athlete, set and rep automatically</li>
+            <li>Results by day, group or athlete, ready to share</li>
+            <li>Save workouts to your library and schedule them again in seconds</li>
+          </ul>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="panel-title"><span>Results · 6×150m</span><span>Men's short sprints</span></div>
+          <div class="log-row"><div><b>Jordan</b><span>Goal 17.5–18.0</span></div><div class="times">17.6 · 17.8 · 17.7 · 17.9 · 18.0 · 17.8</div></div>
+          <div class="log-row"><div><b>Marcus</b><span>Goal 17.5–18.0</span></div><div class="times">17.9 · 18.0 · 18.1 · 18.0 · 18.3 · 18.2</div></div>
+          <div class="log-row"><div><b>Eli</b><span>Goal 18.0–18.5</span></div><div class="times">18.3 · 18.4 · 18.2 · 18.5 · 18.4 · 18.6</div></div>
+          <div class="log-row"><div><b>Andre</b><span>Goal 18.0–18.5</span></div><div class="times">18.1 · 18.2 · 18.4 · 18.3 · 18.5 · 18.4</div></div>
+        </div>
+      </div>
+
+      <!-- Analytics -->
+      <div class="feature reveal">
+        <div class="feature-copy">
+          <span class="eyebrow">Analytics</span>
+          <h2>See who's on pace before they step on the line.</h2>
+          <p class="lead">Every rep you time becomes progress you can see, for you and for your athletes.</p>
+          <ul>
+            <li>Progress over time for every distance</li>
+            <li>An on-pace view against the goal times you set</li>
+            <li>PR days and training bests, crowned in gold</li>
+            <li>A quick feel and soreness check-in after each workout, with an optional note to the coach</li>
+          </ul>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="panel-title"><span>150m · last 8 weeks</span><span>Jordan</span></div>
+          <svg class="chart" viewBox="0 0 400 200" role="img" aria-label="Times trending faster over eight weeks, inside the goal window">
+            <rect x="30" y="130" width="360" height="50" fill="#0064A4" opacity=".08" rx="6"/>
+            <text x="40" y="174" font-size="11" fill="#5A6B80" text-anchor="start" font-family="Inter, sans-serif">goal window</text>
+            <g stroke="#DDE5EE" stroke-width="1">
+              <line x1="30" y1="30" x2="390" y2="30"/><line x1="30" y1="80" x2="390" y2="80"/><line x1="30" y1="130" x2="390" y2="130"/><line x1="30" y1="180" x2="390" y2="180"/>
+            </g>
+            <g font-size="11" fill="#5A6B80" font-family="Inter, sans-serif">
+              <text x="0" y="34">19.0</text><text x="0" y="84">18.5</text><text x="0" y="134">18.0</text><text x="0" y="184">17.5</text>
+            </g>
+            <polyline fill="none" stroke="#0064A4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
+              points="40,44 90,62 140,80 190,76 240,112 290,128 340,146 380,160"/>
+            <g fill="#fff" stroke="#0064A4" stroke-width="2.5">
+              <circle cx="40" cy="44" r="4.5"/><circle cx="90" cy="62" r="4.5"/><circle cx="140" cy="80" r="4.5"/><circle cx="190" cy="76" r="4.5"/>
+              <circle cx="240" cy="112" r="4.5"/><circle cx="290" cy="128" r="4.5"/><circle cx="340" cy="146" r="4.5"/>
+            </g>
+            <circle cx="380" cy="160" r="6" fill="#FFD200" stroke="#C79A00" stroke-width="2"/>
+            <path d="M372 146 L370 134 L376 139 L380 130 L384 139 L390 134 L388 146 Z" fill="#FFD200" stroke="#C79A00" stroke-width="1"/>
+          </svg>
+          <div class="stat-row">
+            <div class="stat"><b>17.7</b><span>Training best</span></div>
+            <div class="stat"><b>86%</b><span>Reps on pace</span></div>
+            <div class="stat"><b>4/5</b><span>Feel today</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team chat -->
+      <div class="feature flip reveal">
+        <div class="feature-copy">
+          <span class="eyebrow">Team chat</span>
+          <h2>One place for the whole team.</h2>
+          <p class="lead">Plans, times and messages live together, so athletes always know what's next, and so do the people at home who ask them.</p>
+          <ul>
+            <li>Whole-team chats and chats for each event group</li>
+            <li>Announcement channels that only coaches post in</li>
+            <li>Read receipts, so you know the message landed</li>
+            <li>Notifications for new messages and each new week's plan</li>
+          </ul>
+        </div>
+        <div class="panel" aria-hidden="true">
+          <div class="panel-title"><span>Sprints</span><span>12 members</span></div>
+          <div class="msg announce"><small>Announcement · Coach</small>Bus leaves 7:15 Saturday. Spikes, warmups, and a water bottle.</div>
+          <div class="msg them"><small>Kayla</small>Do we have practice Friday?</div>
+          <div class="msg me">Yes, 3:30. Light day, check the plan in the app.</div>
+          <div class="read">Read by 11</div>
+          <div class="msg them"><small>Jordan</small>New 150 best today 👑</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- More features -->
+  <section class="navy">
+    <div class="wrap reveal">
+      <span class="eyebrow">And everything else</span>
+      <h2>The details coaches asked for.</h2>
+      <div class="mini-grid">
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div>
+          <h3>Athlete view</h3>
+          <p>Times, bests, history and the week's plan show up on every athlete's phone. Free for athletes.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3-3 3 3"/></svg></div>
+          <h3>Bring your plan</h3>
+          <p>Upload the PDF you already write. TracKing builds the week and asks about anything it isn't sure of.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg></div>
+          <h3>Rest on your lock screen</h3>
+          <p>Rest countdowns follow you to the lock screen, so you never have to unlock to check the clock.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></div>
+          <h3>Finish with the volume buttons</h3>
+          <p>Stop the clock by feel with the phone's volume buttons, eyes on the finish line.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coming soon -->
+  <section class="soft" style="padding:56px 0">
+    <div class="wrap reveal">
+      <div class="soon">
+        <div>
+          <span class="tag">Coming soon</span>
+          <h3>Hands-free finishes</h3>
+          <p>A wearable that stops the clock automatically when your athlete finishes.</p>
+        </div>
+        <a class="btn btn-primary" href="#beta">Hear about it first</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <div class="wrap center reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Simple pricing. Athletes are always free.</h2>
+      <p class="lead">Start free with a small group. Upgrade when the whole team is on board.</p>
+      <div class="billing" role="group" aria-label="Billing period">
+        <button type="button" data-billing="yearly" class="on">Yearly <span class="save">save 44%</span></button>
+        <button type="button" data-billing="monthly">Monthly</button>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <div class="price-note">Forever, for small groups</div>
+          <ul>
+            <li>Up to 5 athletes</li>
+            <li>Track Board timing</li>
+            <li>Workout log and results</li>
+            <li>Athlete view</li>
+            <li class="no">Analytics</li>
+            <li class="no">AI plan uploads</li>
+          </ul>
+          <a class="btn btn-ghost" href="#beta">Start free</a>
+        </div>
+        <div class="plan featured">
+          <h3>Team</h3>
+          <div class="price"><span data-price-yearly>$100</span><span data-price-monthly hidden>$15</span> <small data-per-yearly>/ year</small><small data-per-monthly hidden>/ month</small></div>
+          <div class="price-note"><span data-note-yearly>Just $8.33 a month, billed yearly</span><span data-note-monthly hidden>Billed monthly, cancel anytime</span></div>
+          <ul>
+            <li>Everything in Free</li>
+            <li>Unlimited athletes and groups</li>
+            <li>Assistant coaches</li>
+            <li>Analytics</li>
+            <li>Team chat</li>
+            <li>AI plan uploads</li>
+          </ul>
+          <a class="btn btn-primary" href="#beta">Join the beta</a>
+        </div>
+      </div>
+      <p class="founding"><strong>Free during the beta.</strong> Founding coaches lock in their price for as long as they stay subscribed. Running several teams or a whole program? <a href="#contact" data-topic="Program pricing">Talk to us</a>.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="soft" id="faq">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions coaches ask.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does it work without signal at the track?</summary>
+          <p>Yes. Time and log the whole practice with no signal. Everything uploads to the cloud as soon as your phone is back online.</p>
+        </details>
+        <details>
+          <summary>Who pays?</summary>
+          <p>Only the coach. Athletes join and use TracKing free.</p>
+        </details>
+        <details>
+          <summary>Does it work for distance, hurdles and other groups?</summary>
+          <p>Yes. Any group that runs reps works: sprints, hurdles, middle distance and distance. Field events don't train in timed reps, so they aren't the focus yet.</p>
+        </details>
+        <details>
+          <summary>Can my assistant coaches use it?</summary>
+          <p>Yes. The head coach invites assistant coaches and chooses what each one can do, like timing, editing the plan, or managing athletes.</p>
+        </details>
+        <details>
+          <summary>Who can see team chats?</summary>
+          <p>Everyone in a chat can see its messages. Coaches decide who's in each chat (the whole team, an event group, or specific athletes), can make announcement channels only coaches post in, and can moderate. Anyone can report or block a message, and reports go to the team's coaches.</p>
+        </details>
+        <details>
+          <summary>Is my team's data private?</summary>
+          <p>Yes. Your team's plans, times and chats are only visible to your team. There are no ads, and we never sell your data. Read the <a href="/privacy/">Privacy Policy</a>.</p>
+        </details>
+        <details>
+          <summary>How do athletes join?</summary>
+          <p>Share your team code. Athletes download TracKing, sign in, and enter the code. You can require coach approval before anyone joins.</p>
+        </details>
+        <details>
+          <summary>Is it on Android?</summary>
+          <p>TracKing is an iPhone app for now.</p>
+        </details>
+        <details>
+          <summary>How old do athletes need to be?</summary>
+          <p>13 or older. Athletes under 18 should use TracKing with a parent's or guardian's permission.</p>
+        </details>
+        <details>
+          <summary>How do I delete my account?</summary>
+          <p>In the app, go to Profile, then Delete Account. <a href="/delete-account/">Here's what gets deleted</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beta signup -->
+  <section class="navy" id="beta">
+    <div class="wrap form-grid reveal">
+      <div>
+        <span class="eyebrow">Beta</span>
+        <h2>Be one of the first teams on TracKing.</h2>
+        <p class="lead">Join the beta, use every Team feature free, and lock in founding-coach pricing when TracKing launches on the App Store.</p>
+      </div>
+      <form action="https://formsubmit.co/brandonburnsdev@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="TracKing beta signup">
+        <input type="hidden" name="_next" value="https://trackingreps.com/thanks/">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row">
+          <div><label for="b-name">Name</label><input id="b-name" name="name" autocomplete="name" required></div>
+          <div><label for="b-email">Email</label><input id="b-email" type="email" name="email" autocomplete="email" required></div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="b-role">I'm a</label>
+            <select id="b-role" name="role" required>
+              <option value="">Choose one</option>
+              <option>Head coach</option><option>Assistant coach</option><option>Private coach</option><option>Athlete</option><option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="b-level">Level</label>
+            <select id="b-level" name="level">
+              <option value="">Choose one</option>
+              <option>High school</option><option>Club</option><option>College</option><option>Private coaching</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div><label for="b-team">School or club</label><input id="b-team" name="school_or_club" autocomplete="organization"></div>
+          <div><label for="b-size">Athletes you coach</label><input id="b-size" name="athletes" inputmode="numeric" placeholder="e.g. 40"></div>
+        </div>
+        <button class="btn btn-gold" type="submit">Join the beta</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="wrap form-grid reveal">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2>Questions? Want a walkthrough?</h2>
+        <p class="lead">Book a 15-minute demo, ask a question, or tell us what your team needs. TracKing is made by Brandon Burns at BurnsDev, and every message gets read.</p>
+        <ul class="contact-list">
+          <li><b>Email</b><a href="mailto:brandonburnsdev@gmail.com">brandonburnsdev@gmail.com</a></li>
+          <li><b>Demo</b><a href="#contact" data-topic="Book a 15-minute demo">Book a 15-minute demo</a></li>
+          <li><b>Help</b><a href="/support/">Support and common questions</a></li>
+        </ul>
+      </div>
+      <form action="https://formsubmit.co/brandonburnsdev@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="TracKing website message">
+        <input type="hidden" name="_next" value="https://trackingreps.com/thanks/">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row">
+          <div><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required></div>
+          <div><label for="c-email">Email</label><input id="c-email" type="email" name="email" autocomplete="email" required></div>
+        </div>
+        <div class="row">
+          <div><label for="c-team">School or club</label><input id="c-team" name="school_or_club" autocomplete="organization"></div>
+          <div>
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>Book a 15-minute demo</option><option>Question</option><option>Support</option><option>Program pricing</option><option>Partnership or press</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+        <label for="c-msg">Message</label>
+        <textarea id="c-msg" name="message" required></textarea>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+{% include footer.html %}
+</body>
+</html>
