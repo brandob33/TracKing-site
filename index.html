@@ -12,53 +12,24 @@ description: TracKing is the track & field coaching app. Time every group from o
 
 <main>
   <!-- Hero -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">For track &amp; field coaches</span>
-        <h1>Run the whole track from <span class="accent">one phone.</span></h1>
-        <p class="sub">Your stopwatch, clipboard and team chat, in one app.</p>
-        <p class="lead">Time every group you have on the track at once, start rest with a tap, and get every athlete their times the moment they cross the line.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="#beta">Join the beta</a>
-          <a class="btn btn-ghost" href="#how">See how it works</a>
-        </div>
-        <p class="hero-note">Free for up to 5 athletes. Coaches pay, athletes never do. iPhone app.</p>
+  <section class="hero hero-video">
+    <video class="hero-bg" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-poster.jpg" aria-hidden="true">
+      <source src="/assets/video/hero-1080.webm" type="video/webm" media="(min-width: 900px)">
+      <source src="/assets/video/hero-1080.mp4" type="video/mp4" media="(min-width: 900px)">
+      <source src="/assets/video/hero-720.mp4" type="video/mp4">
+    </video>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-content">
+      <span class="eyebrow">For track &amp; field coaches</span>
+      <h1>Run the whole track from <span class="accent">one phone.</span></h1>
+      <p class="sub">Your stopwatch, clipboard and team chat, in one app.</p>
+      <p class="lead">Time every group you have on the track at once, start rest with a tap, and get every athlete their times the moment they cross the line.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#beta">Join the beta</a>
+        <a class="btn btn-outline-light" href="#how">See how it works</a>
       </div>
-
-      <div class="phone" aria-label="TracKing Track Board timing several groups at once" role="img">
-        <div class="screen">
-          <div class="island"></div>
-          <div class="screen-title"><strong>Track Board</strong><span>Tue · 4 groups</span></div>
-
-          <div class="card" style="--lane:#0064A4">
-            <div class="card-top"><span class="card-group">Men's short sprints</span><span class="card-rep">Rep 3 of 6 · 150m</span></div>
-            <div class="clock" data-run="17.2">17<small>.2</small></div>
-            <div class="chips"><span class="chip done">Jordan 17.82</span><span class="chip done">Marcus 18.05</span><span class="chip">Eli</span><span class="chip">Andre</span></div>
-          </div>
-
-          <div class="card" style="--lane:#E8822A">
-            <div class="card-top"><span class="card-group">Women's long sprints</span><span class="card-rep">Rest · next 300m</span></div>
-            <div class="clock rest" data-rest="134">2:14</div>
-            <div class="restbar"><i></i></div>
-          </div>
-
-          <div class="card" style="--lane:#1B3D6D">
-            <div class="card-top"><span class="card-group">Distance</span><span class="card-rep">Rep 2 of 5 · 1000m</span></div>
-            <div class="clock" data-run="168.3">2:48<small>.3</small></div>
-            <div class="chips"><span class="chip">Sam</span><span class="chip">Riley</span><span class="chip">Noah</span><span class="chip">Ava</span><span class="chip">Mia</span></div>
-          </div>
-
-          <div class="card" style="--lane:#2E9D5B">
-            <div class="card-top"><span class="card-group">Women's short sprints</span><span class="card-rep">Up next · 4×60m</span></div>
-            <div class="chips" style="margin-top:8px"><span class="chip go">GO</span><span class="chip">Kayla</span><span class="chip">Tess</span><span class="chip">Bri</span></div>
-          </div>
-
-          <div class="tabbar"><span>Today</span><span class="on">Workout</span><span>Results</span><span>Chat</span><span>Profile</span></div>
-        </div>
-      </div>
+      <p class="hero-note">Free for up to 5 athletes. Coaches pay, athletes never do. iPhone app.</p>
     </div>
-    <div class="lanes" aria-hidden="true"></div>
   </section>
 
   <!-- Built for -->
@@ -117,13 +88,36 @@ description: TracKing is the track & field coaching app. Time every group from o
             <li>Works with no signal at the track and syncs when you're back online</li>
           </ul>
         </div>
-        <div class="panel" aria-hidden="true">
-          <div class="panel-title"><span>Today's practice</span><span>4 groups live</span></div>
-          <div class="log-row"><div><b>Men's short sprints</b><span>6×150m · rep 3 running</span></div><div class="times" style="color:var(--blue)">17.2</div></div>
-          <div class="log-row"><div><b>Women's long sprints</b><span>3×300m · resting</span></div><div class="times" style="color:var(--rest)">2:14</div></div>
-          <div class="log-row"><div><b>Distance</b><span>5×1000m · rep 2 running</span></div><div class="times" style="color:var(--blue)">2:48.3</div></div>
-          <div class="log-row"><div><b>Hurdles</b><span>8×hurdle starts · done</span></div><div class="times" style="color:var(--go)">Done</div></div>
-          <div class="log-row"><div><b>Women's short sprints</b><span>4×60m · up next</span></div><div class="times">Ready</div></div>
+        <div class="phone" aria-label="TracKing Track Board timing several groups at once" role="img">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="screen-title"><strong>Track Board</strong><span>Tue · 4 groups</span></div>
+
+            <div class="card" style="--lane:#0064A4">
+              <div class="card-top"><span class="card-group">Men's short sprints</span><span class="card-rep">Rep 3 of 6 · 150m</span></div>
+              <div class="clock" data-run="17.2">17<small>.2</small></div>
+              <div class="chips"><span class="chip done">Jordan 17.82</span><span class="chip done">Marcus 18.05</span><span class="chip">Eli</span><span class="chip">Andre</span></div>
+            </div>
+
+            <div class="card" style="--lane:#E8822A">
+              <div class="card-top"><span class="card-group">Women's long sprints</span><span class="card-rep">Rest · next 300m</span></div>
+              <div class="clock rest" data-rest="134">2:14</div>
+              <div class="restbar"><i></i></div>
+            </div>
+
+            <div class="card" style="--lane:#1B3D6D">
+              <div class="card-top"><span class="card-group">Distance</span><span class="card-rep">Rep 2 of 5 · 1000m</span></div>
+              <div class="clock" data-run="168.3">2:48<small>.3</small></div>
+              <div class="chips"><span class="chip">Sam</span><span class="chip">Riley</span><span class="chip">Noah</span><span class="chip">Ava</span><span class="chip">Mia</span></div>
+            </div>
+
+            <div class="card" style="--lane:#2E9D5B">
+              <div class="card-top"><span class="card-group">Women's short sprints</span><span class="card-rep">Up next · 4×60m</span></div>
+              <div class="chips" style="margin-top:8px"><span class="chip go">GO</span><span class="chip">Kayla</span><span class="chip">Tess</span><span class="chip">Bri</span></div>
+            </div>
+
+            <div class="tabbar"><span>Today</span><span class="on">Workout</span><span>Results</span><span>Chat</span><span>Profile</span></div>
+          </div>
         </div>
       </div>
 
