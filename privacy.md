@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # TracKing Privacy Policy
 
-**Effective date:** December 7, 2026
+**Effective date:** December 11, 2026
 
 TracKing helps track and field coaches plan workouts and time their athletes, and helps athletes see their plan and log their own training. This policy explains what TracKing collects, why, who can see it, and what you can do about it. TracKing is made by Brandon Burns, doing business as BurnsDev ("we," "us").
 
@@ -17,11 +17,11 @@ TracKing helps track and field coaches plan workouts and time their athletes, an
 - **Training data:** workout plans, warm-ups, and the times logged for each rep, including who logged them and how they were timed (coach stopwatch, self-timed, or typed in).
 - **Check-ins:** after a workout, athletes can say how they feel and how sore they are (each from 1 to 10) and leave a note for their coach.
 - **Personal records** you add to your profile.
-- **Chat:** the messages you send in team chats, when you've read a chat (for "Seen by"), messages you report and why, and the people you block.
+- **Chat:** the messages you send in team chats and direct messages, including any photos and videos you choose to send, when you've read a chat (for "Seen by"), messages you report and why, and the people you block.
 - **Imported documents (coaches only):** if a coach allows it, a PDF plan they import is sent to Google's Gemini AI to read it. See "AI import" below.
 - **Device token for notifications:** if you allow notifications, a token that lets us send chat and new-week notifications to your phone.
 
-We don't collect your location, contacts, photos, Apple Health data, advertising identifiers, or browsing history. We don't track you across other companies' apps or websites, we don't sell or share your data for advertising, and there are no ads in TracKing.
+We don't collect your location, contacts, Apple Health data, or any photos or videos other than the ones you choose to send in chat. We don't collect advertising identifiers or browsing history. We don't track you across other companies' apps or websites, we don't sell or share your data for advertising, and there are no ads in TracKing.
 
 ## Why we use it
 
@@ -30,9 +30,10 @@ Only to run the app: signing you in, putting you on your team, showing your coac
 ## Who can see it
 
 - **Coaches on your team** see your name, groups, every time logged for you, and your check-ins. Coaches with chat permission see messages reported in your team's chats.
-- **Teammates** see your name and the messages you send in chats they're in. They don't see your times or check-ins.
+- **Direct messages** are between one coach and one athlete. Either can start one. The head coach can also read direct messages between other coaches and athletes.
+- **Teammates** see your name and the messages, photos, and videos you send in chats they're in. They don't see your times or check-ins.
 - **You** see your own times and check-ins, your team's plan, and the chats you're in.
-- **Service providers:** we store data with Google Firebase (Authentication, Cloud Firestore, Cloud Functions, and Cloud Messaging for notifications). Apple delivers notifications to your iPhone. Google and Apple process this data for us under their terms.
+- **Service providers:** we store data with Google Firebase (Authentication, Cloud Firestore, Cloud Storage for chat photos and videos, Cloud Functions, and Cloud Messaging for notifications). Apple delivers notifications to your iPhone. Google and Apple process this data for us under their terms.
 - **Legal reasons:** we may share information if the law requires it, or to protect someone's safety.
 
 ## AI import
@@ -50,7 +51,7 @@ We keep your data while your account exists, or until your coach deletes the tea
 Delete your account anytime in the app: **Profile > Delete Account**. This removes your account, your sign-in, your profile, your notification token, the times you logged yourself, and your check-ins, and takes you off your team.
 
 - **Times your coach logged** for you stay with the team's records, without your name.
-- **Chat messages you sent** stay in the team's chats under the name you used. You can delete your own messages before deleting your account, by pressing and holding a message and choosing Delete.
+- **Chat messages you sent** stay in the team's chats under the name you used. You can delete your own messages before deleting your account, by pressing and holding a message and choosing Delete. Deleting a message also deletes its photo or video.
 - **If you're the head coach,** deleting your account deletes your team and all of its data, including every athlete's times, check-ins, and chats.
 
 You can also email us to ask for a copy of your data or to have it deleted.

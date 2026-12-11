@@ -6,7 +6,7 @@ permalink: /terms/
 
 # TracKing Terms of Use
 
-**Effective date:** December 7, 2026
+**Effective date:** December 11, 2026
 
 These Terms of Use ("Terms") are an agreement between you and Brandon Burns, a sole proprietor doing business as BurnsDev ("we," "us," "our"), and apply to the TracKing iOS app (the "App").
 
@@ -29,14 +29,14 @@ You are responsible for your account and for everything that happens under it. K
 TracKing connects coaches and athletes on a team. When you join a team:
 
 - **Coaches** on the team can see your name, your groups, the times logged for you, and your post-workout check-ins (how you felt, how sore you were, and any note you wrote).
-- **Teammates** can see your name, and the messages you send in chats they're in. Athletes can't see each other's times.
+- **Teammates** can see your name, and the messages, photos, and videos you send in chats they're in. Direct messages are between one coach and one athlete; the head coach can also read them. Athletes can't see each other's times.
 - The **head coach** controls the team. They can approve or remove members, give other coaches permissions, and delete the team and its data.
 
 Anyone with a team's join code can ask to join while the code is valid. Coaches are responsible for who they let on their team and for sharing codes only with their athletes and staff.
 
 ## 4. Chat rules
 
-Team chats are for training and team business. You agree not to post, send, or share anything that:
+Team chats and direct messages are for training and team business. You agree not to post, send, or share anything (including photos and videos) that:
 
 - harasses, bullies, threatens, intimidates, or demeans anyone;
 - is hateful or discriminatory toward anyone because of race, ethnicity, religion, sex, gender identity, sexual orientation, disability, or any other protected trait;
@@ -75,7 +75,7 @@ You agree not to:
 
 ## 8. Your content
 
-You keep ownership of the plans, times, check-ins, messages, and other content you put into the App ("Your Content"). You give us a limited, non-exclusive, worldwide, royalty-free license to store, process, send, and show Your Content only as needed to run the App for you and your team, including sending imported documents to our AI provider as described in our Privacy Policy. This license ends when Your Content is deleted, except for copies kept for a short time in backups or service logs, or as required by law.
+You keep ownership of the plans, times, check-ins, messages, photos, videos, and other content you put into the App ("Your Content"). You give us a limited, non-exclusive, worldwide, royalty-free license to store, process, send, and show Your Content only as needed to run the App for you and your team, including sending imported documents to our AI provider as described in our Privacy Policy. This license ends when Your Content is deleted, except for copies kept for a short time in backups or service logs, or as required by law.
 
 You confirm that you have the right to share Your Content and that it doesn't break these Terms or anyone's rights.
 
