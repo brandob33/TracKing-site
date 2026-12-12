@@ -6,11 +6,11 @@ permalink: /terms/
 
 # TracKing Terms of Use
 
-**Effective date:** December 11, 2026
+**Effective date:** December 12, 2026
 
 These Terms of Use ("Terms") are an agreement between you and Brandon Burns, a sole proprietor doing business as BurnsDev ("we," "us," "our"), and apply to the TracKing iOS app (the "App").
 
-Your use of the App is also governed by Apple's Licensed Application End User License Agreement (the "Apple EULA"), available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/. These Terms add to the Apple EULA. If the two conflict, these Terms control as between you and us, except for section 17 (Apple terms), which always applies. Our [Privacy Policy](/privacy/) explains how we handle your information.
+Your use of the App is also governed by Apple's Licensed Application End User License Agreement (the "Apple EULA"), available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/. These Terms add to the Apple EULA. If the two conflict, these Terms control as between you and us, except for section 18 (Apple terms), which always applies. Our [Privacy Policy](/privacy/) explains how we handle your information.
 
 By creating an account or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
@@ -79,49 +79,60 @@ You keep ownership of the plans, times, check-ins, messages, photos, videos, and
 
 You confirm that you have the right to share Your Content and that it doesn't break these Terms or anyone's rights.
 
-## 9. Ending your use
+## 9. The Team plan
+
+TracKing is free for teams of up to 5 athletes. The Team plan adds unlimited athletes, assistant coaches, team chat (including direct messages, photos, and videos), analytics, and AI plan uploads. Athletes never pay.
+
+- **Who pays.** The head coach buys the Team plan in the App through their Apple account, and it covers their whole team. One subscription pays for one team.
+- **Price and renewal.** The price and billing period are shown in the App before you buy (currently US $14.99 a month or US $99.99 a year, plus any tax). It renews automatically at the end of each period unless you cancel at least 24 hours before the period ends. Cancel anytime in your iPhone's Settings > [your name] > Subscriptions; you keep the Team plan until the end of the period you paid for.
+- **Billing through Apple.** Apple handles payment, and Apple's terms govern billing. Refunds are handled by Apple under its policies; we can't issue them directly.
+- **If the plan ends.** Your team's data stays. Features that need the Team plan stop working until you subscribe again: chats can still be read but not posted in, no new assistant coaches can be invited, and no new athletes can join beyond 5.
+- **Changes.** We may change Team plan features or prices. Apple will tell you about price increases as it requires.
+- **Deleting your account doesn't cancel your subscription.** Cancel it with Apple first.
+
+## 10. Ending your use
 
 You can stop using the App and delete your account anytime in the App: **Profile > Delete Account**. If you're the head coach, deleting your account also deletes your team and all of its data.
 
-We may suspend or end your access, or remove content, if you break these Terms, if your use creates risk or legal exposure for us or others, or if we stop offering the App. Where reasonable, we'll tell you first. Sections 5, 6, 8 (for content already shared), 10, 11, 12, 13, 14, 16, and 17 continue to apply after your account ends.
+We may suspend or end your access, or remove content, if you break these Terms, if your use creates risk or legal exposure for us or others, or if we stop offering the App. Where reasonable, we'll tell you first. Sections 5, 6, 8 (for content already shared), 9 (for charges already made), 11, 12, 13, 14, 15, 17, and 18 continue to apply after your account ends.
 
-## 10. Third-party services
+## 11. Third-party services
 
 The App relies on services from Apple and Google, such as sign-in, hosting, notifications, and AI. We aren't responsible for those services, their availability, or their terms and privacy practices.
 
-## 11. Disclaimers
+## 12. Disclaimers
 
 TO THE FULLEST EXTENT PERMITTED BY LAW, THE APP, INCLUDING AI IMPORTS, ANALYTICS, AND ALL OTHER CONTENT, IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, NON-INFRINGEMENT, AND QUIET ENJOYMENT. WE DON'T WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, OR SECURE, THAT TIMES OR MESSAGES WILL ALWAYS SYNC OR BE DELIVERED, OR THAT DATA WILL NEVER BE LOST.
 
-## 12. Limitation of liability
+## 13. Limitation of liability
 
 TO THE FULLEST EXTENT PERMITTED BY LAW:
 
 - WE WON'T BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, OR GOODWILL, ARISING OUT OF OR RELATED TO THE APP OR THESE TERMS;
 - WE AREN'T RESPONSIBLE FOR ANY INJURY RESULTING FROM TRAINING, OR FOR THE CONDUCT OF ANY USER, INCLUDING COACHES AND TEAMMATES, OR FOR ANY MESSAGE ANYONE SENDS;
-- OUR TOTAL LIABILITY FOR ALL CLAIMS RELATED TO THE APP OR THESE TERMS WON'T EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID FOR THE APP IN THE 12 MONTHS BEFORE THE CLAIM, OR (B) US $50.
+- OUR TOTAL LIABILITY FOR ALL CLAIMS RELATED TO THE APP OR THESE TERMS WON'T EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID FOR THE APP AND THE TEAM PLAN IN THE 12 MONTHS BEFORE THE CLAIM, OR (B) US $50.
 
 These limits apply to every legal theory, even if we were told the damage was possible. They don't limit liability for fraud, gross negligence, willful misconduct, or anything else that can't be limited under applicable law. Some places don't allow certain of these limits, so they may not fully apply to you.
 
-## 13. Indemnity
+## 14. Indemnity
 
 You agree to defend, indemnify, and hold harmless Brandon Burns (and any business entity that later takes over the App) from any claims, losses, damages, and costs (including reasonable attorneys' fees) arising from Your Content, your use of the App, or your violation of these Terms or anyone's rights.
 
-## 14. Governing law and disputes
+## 15. Governing law and disputes
 
 These Terms are governed by the laws of the State of California, without regard to its conflict-of-law rules. Before filing any claim, you agree to contact us at [brandonburnsdev@gmail.com](mailto:brandonburnsdev@gmail.com) and try to resolve the dispute informally for at least 30 days. Any claim that isn't resolved will be brought only in the state or federal courts located in Orange County, California, and you and we consent to their jurisdiction, except that either of us may bring an individual claim in small claims court. If you live in the European Union or the United Kingdom, you keep any protections and the right to bring claims in your home country that your local law gives you.
 
 Disagreements between you and your coach, teammates, or anyone else on your team are yours to resolve. We have no obligation to get involved.
 
-## 15. Changes to these Terms
+## 16. Changes to these Terms
 
 We may update these Terms. We'll post the new version on this page and update the effective date, and if a change is significant we'll tell you in the App before it takes effect. If you keep using the App after the change takes effect, you accept the updated Terms.
 
-## 16. General
+## 17. General
 
 These Terms, the Apple EULA, and our Privacy Policy are the entire agreement between you and us about the App. If any part of these Terms is found unenforceable, the rest stays in effect. Our failure to enforce a provision isn't a waiver. You may not transfer these Terms without our consent; we may transfer them, for example to a business entity that takes over the App.
 
-## 17. Apple terms
+## 18. Apple terms
 
 If you got the App from Apple's App Store, these terms also apply, and they control over anything else in these Terms:
 
@@ -135,7 +146,7 @@ If you got the App from Apple's App Store, these terms also apply, and they cont
 - You must comply with any third-party terms that apply when you use the App, such as your wireless carrier's terms.
 - Apple and its subsidiaries are third-party beneficiaries of these Terms. Once you accept these Terms, Apple has the right (and is deemed to have accepted the right) to enforce them against you as a third-party beneficiary.
 
-## 18. Contact
+## 19. Contact
 
 Brandon Burns, doing business as BurnsDev
 Costa Mesa, California, USA

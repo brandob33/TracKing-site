@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # TracKing Privacy Policy
 
-**Effective date:** December 11, 2026
+**Effective date:** December 12, 2026
 
 TracKing helps track and field coaches plan workouts and time their athletes, and helps athletes see their plan and log their own training. This policy explains what TracKing collects, why, who can see it, and what you can do about it. TracKing is made by Brandon Burns, doing business as BurnsDev ("we," "us").
 
@@ -19,6 +19,7 @@ TracKing helps track and field coaches plan workouts and time their athletes, an
 - **Personal records** you add to your profile.
 - **Chat:** the messages you send in team chats and direct messages, including any photos and videos you choose to send, when you've read a chat (for "Seen by"), messages you report and why, and the people you block.
 - **Imported documents (coaches only):** if a coach allows it, a PDF plan they import is sent to Google's Gemini AI to read it. See "AI import" below.
+- **Subscription details (head coaches):** if you buy the Team plan, Apple sends us a signed record of the purchase (the product, an Apple transaction ID, and when it renews or ends) so we can turn the plan on for your team. We never see your payment details; Apple handles payment.
 - **Device token for notifications:** if you allow notifications, a token that lets us send chat and new-week notifications to your phone.
 
 We don't collect your location, contacts, Apple Health data, or any photos or videos other than the ones you choose to send in chat. We don't collect advertising identifiers or browsing history. We don't track you across other companies' apps or websites, we don't sell or share your data for advertising, and there are no ads in TracKing.
