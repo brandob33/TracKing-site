@@ -12,12 +12,13 @@ TracKing helps track and field coaches plan workouts and time their athletes, an
 
 ## What we collect
 
-- **Account details:** your name, email address, whether you're a coach or an athlete, and how you sign in (Apple, Google, or email). If you use Sign in with Apple and hide your email, we only see Apple's relay address.
-- **Team details:** the team you coach or belong to, the event and gender groups your coach puts you in, and, for coaches, the permissions the head coach gives you.
+- **Account details:** your name, email address, birth year, whether you're a coach, an athlete, or a parent, and how you sign in (Apple, Google, or email). If you use Sign in with Apple and hide your email, we only see Apple's relay address.
+- **Team details:** the team you coach or belong to, the team's level (high school, college, or personal training), the event and gender groups your coach puts you in, and, for coaches, the permissions the head coach gives you.
 - **Training data:** workout plans, warm-ups, and the times logged for each rep, including who logged them and how they were timed (coach stopwatch, self-timed, or typed in).
 - **Check-ins:** after a workout, athletes can say how they feel and how sore they are (each from 1 to 10) and leave a note for their coach.
 - **Personal records** you add to your profile.
-- **Chat:** the messages you send in team chats and direct messages, including any photos and videos you choose to send, when you've read a chat (for "Seen by"), messages you report and why, and the people you block.
+- **Chat:** the messages you send in team chats, coaches chats, and direct messages, including any photos and videos you choose to send and any workout you attach, when you've read a chat (for "Seen by"), messages you report and why, who removed a message and when, and the people you block.
+- **Parent accounts:** which athlete a parent follows, the invite code they used, and whether they turned off coach messages to their athlete.
 - **Imported documents (coaches only):** if a coach allows it, a PDF plan they import is sent to Google's Gemini AI to read it. See "AI import" below.
 - **Subscription details (head coaches):** if you buy the Team plan, Apple sends us a signed record of the purchase (the product, an Apple transaction ID, and when it renews or ends) so we can turn the plan on for your team. We never see your payment details; Apple handles payment.
 - **Device token for notifications:** if you allow notifications, a token that lets us send chat and new-week notifications to your phone.
@@ -26,12 +27,14 @@ We don't collect your location, contacts, Apple Health data, or any photos or vi
 
 ## Why we use it
 
-Only to run the app: signing you in, putting you on your team, showing your coach's plan, sharing times and check-ins between you and your coaches, running team chats, sending notifications you allowed, and keeping chat safe (reports and blocks).
+Only to run the app: signing you in, checking your age (to keep out children under 13 and to turn on protections for athletes under 18), putting you on your team, showing your coach's plan, sharing times and check-ins between you and your coaches, running team chats, sending notifications you allowed, and keeping chat safe (reports and blocks).
 
 ## Who can see it
 
 - **Coaches on your team** see your name, groups, every time logged for you, and your check-ins. Coaches with chat permission see messages reported in your team's chats.
-- **Direct messages** are between one coach and one athlete. Either can start one. The head coach can also read direct messages between other coaches and athletes.
+- **Coaches chats:** on high school teams, and for any athlete under 18, there are no one-on-one chats with a coach. Instead each athlete has a chat with all of the team's coaches, and every coach can read it. The athlete or a coach can add the athlete's parents to it.
+- **Direct messages** (only for adult athletes on college and personal training teams) are between one coach and one athlete. Either can start one. The head coach can also read direct messages between other coaches and athletes.
+- **Parents** who join with an invite see their athlete's plan, times, check-ins, and analytics, the team's announcements for their athlete's groups, and their athlete's coaches chat if they were added to it. They don't see group chats or other athletes' data, and they can't change anything.
 - **Teammates** see your name and the messages, photos, and videos you send in chats they're in. They don't see your times or check-ins.
 - **You** see your own times and check-ins, your team's plan, and the chats you're in.
 - **Service providers:** we store data with Google Firebase (Authentication, Cloud Firestore, Cloud Storage for chat photos and videos, Cloud Functions, and Cloud Messaging for notifications). Apple delivers notifications to your iPhone. Google and Apple process this data for us under their terms.
@@ -47,12 +50,14 @@ If the coach says no, PDFs are read on the iPhone using Apple Intelligence and a
 
 We keep your data while your account exists, or until your coach deletes the team. Imported PDFs aren't kept after they're read. Backups and service logs may keep copies for a short time after deletion.
 
+On high school teams, and in chats with athletes under 18, messages are kept on record to protect athletes: removing a message hides it but keeps its text, who removed it, and when, and deleting a chat archives it. The head coach can export these records. They're deleted when the team is deleted. Reports are kept for 1 year after they're closed. If the law requires us to report content (for example, to the National Center for Missing & Exploited Children), we keep that content and related account data for as long as the law requires, currently 1 year.
+
 ## Deleting your data
 
 Delete your account anytime in the app: **Profile > Delete Account**. This removes your account, your sign-in, your profile, your notification token, the times you logged yourself, and your check-ins, and takes you off your team.
 
 - **Times your coach logged** for you stay with the team's records, without your name.
-- **Chat messages you sent** stay in the team's chats under the name you used. You can delete your own messages before deleting your account, by pressing and holding a message and choosing Delete. Deleting a message also deletes its photo or video.
+- **Chat messages you sent** stay in the team's chats under the name you used. You can delete your own messages before deleting your account, by pressing and holding a message and choosing Delete. Deleting a message also deletes its photo or video. In chats kept on record (see above), removing a message hides it instead.
 - **If you're the head coach,** deleting your account deletes your team and all of its data, including every athlete's times, check-ins, and chats.
 
 You can also email us to ask for a copy of your data or to have it deleted.
@@ -63,7 +68,9 @@ This policy also covers trackingreps.com. The site doesn't use cookies, ads, or 
 
 ## Children and teens
 
-TracKing is for people 13 and older. Athletes under 18 should use TracKing with a parent's or guardian's permission. We don't knowingly collect information from children under 13. If you believe a child under 13 has an account, email us and we'll delete it.
+TracKing is for people 13 and older. We ask for your birth year when you sign up and don't let anyone younger than 13 make an account. Coach and parent accounts are for adults (18 and older). Athletes under 18 should use TracKing with a parent's or guardian's permission, and get extra protections in chat on every team: no one-on-one chats with a coach, at least two coaches in every chat, messages only from 5 AM to 9 PM, and messages kept on record. A parent can follow their athlete with a parent account and turn off coach messages. We don't knowingly collect information from children under 13. If you believe a child under 13 has an account, email us and we'll delete it.
+
+To ask us to remove an intimate image shared without consent, use our [removal request form](/report/). We act on valid requests within 48 hours.
 
 ## Security
 

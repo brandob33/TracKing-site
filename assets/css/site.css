@@ -226,6 +226,10 @@ section { padding: 96px 0; }
 .mini p { margin: 0; font-size: 15px; }
 .mini .icon { width: 42px; height: 42px; border-radius: 12px; background: var(--gold); color: var(--navy-deep); display: grid; place-items: center; margin-bottom: 16px; }
 .mini .icon svg { width: 22px; height: 22px; }
+.safe-grid .mini { background: var(--bg-soft); border-color: var(--line); }
+.safe-grid .mini h3 { color: var(--ink); }
+.safe-grid .mini p { color: var(--muted); }
+.safe-grid .mini .icon { background: var(--blue); color: #fff; }
 
 /* Coming soon */
 .soon { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: #fff; border: 1px dashed #B9C8D8; border-radius: 24px; padding: 30px 34px; }
