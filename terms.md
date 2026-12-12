@@ -18,7 +18,7 @@ By creating an account or using the App, you agree to these Terms. If you do not
 
 You must be at least 13 years old to use the App. If you are under 18 (or the age of majority where you live), you may use the App only with the permission of a parent or legal guardian, who agrees to these Terms for you.
 
-Coaches must be at least 18. By creating a team, you confirm that you are allowed to coach the athletes you invite, and that your school, club, or program permits you to use the App with them.
+Coaches and parents must be at least 18. By creating a team, you confirm that you are allowed to coach the athletes you invite, and that your school, club, or program permits you to use the App with them.
 
 ## 2. Your account
 
@@ -29,14 +29,16 @@ You are responsible for your account and for everything that happens under it. K
 TracKing connects coaches and athletes on a team. When you join a team:
 
 - **Coaches** on the team can see your name, your groups, the times logged for you, and your post-workout check-ins (how you felt, how sore you were, and any note you wrote).
-- **Teammates** can see your name, and the messages, photos, and videos you send in chats they're in. Direct messages are between one coach and one athlete; the head coach can also read them. Athletes can't see each other's times.
+- **Teammates** can see your name, and the messages, photos, and videos you send in chats they're in. Athletes can't see each other's times.
+- **Coaches chats and direct messages.** On high school teams, and for any athlete under 18, athletes message all of the team's coaches together instead of one coach, chats with athletes need at least two coaches on the team, messages can be sent only from 5 AM to 9 PM, and messages are kept on record (removing a message hides it; the head coach can export chats). Direct messages between one coach and one athlete are only for adult athletes on college and personal training teams; the head coach can also read them.
+- **Parents** who join with an invite from their athlete or a coach can see their athlete's plan, times, check-ins, and analytics, team announcements, and their athlete's coaches chat if they were added to it. Parents can't change anything or post, and can turn off coach messages to their athlete.
 - The **head coach** controls the team. They can approve or remove members, give other coaches permissions, and delete the team and its data.
 
 Anyone with a team's join code can ask to join while the code is valid. Coaches are responsible for who they let on their team and for sharing codes only with their athletes and staff.
 
 ## 4. Chat rules
 
-Team chats and direct messages are for training and team business. You agree not to post, send, or share anything (including photos and videos) that:
+Team chats, coaches chats, and direct messages are for training and team business. You agree not to post, send, or share anything (including photos and videos) that:
 
 - harasses, bullies, threatens, intimidates, or demeans anyone;
 - is hateful or discriminatory toward anyone because of race, ethnicity, religion, sex, gender identity, sexual orientation, disability, or any other protected trait;
@@ -45,7 +47,7 @@ Team chats and direct messages are for training and team business. You agree not
 - shares someone else's private information without their permission;
 - is spam, or infringes anyone's rights.
 
-**We do not tolerate objectionable content or abusive users.** You can report a message by pressing and holding it and choosing Report, and block someone so you no longer see their messages. Reports go to your team's coaches, who can delete messages. You can also email us at [brandonburnsdev@gmail.com](mailto:brandonburnsdev@gmail.com). We review reports within 24 hours and may remove content and suspend or close the accounts of people who break these rules.
+**We do not tolerate objectionable content or abusive users.** You can report a message by pressing and holding it and choosing Report, and block someone so you no longer see their messages. Reports go to your team's coaches, who can remove messages. You can also email us at [brandonburnsdev@gmail.com](mailto:brandonburnsdev@gmail.com). We review reports within 24 hours and may remove content and suspend or close the accounts of people who break these rules.
 
 If anyone is in danger, contact local emergency services right away. Don't rely on the App in an emergency.
 
@@ -81,12 +83,13 @@ You confirm that you have the right to share Your Content and that it doesn't br
 
 ## 9. The Team plan
 
-TracKing is free for teams of up to 5 athletes. The Team plan adds unlimited athletes, assistant coaches, team chat (including direct messages, photos, and videos), analytics, and AI plan uploads. Athletes never pay.
+TracKing is free for teams of up to 5 athletes. The Team plan adds unlimited athletes, assistant coaches, parent accounts, team chat (including photos and videos), analytics, and AI plan uploads. Athletes and parents never pay.
 
 - **Who pays.** The head coach buys the Team plan in the App through their Apple account, and it covers their whole team. One subscription pays for one team.
-- **Price and renewal.** The price and billing period are shown in the App before you buy (currently US $14.99 a month or US $99.99 a year, plus any tax). It renews automatically at the end of each period unless you cancel at least 24 hours before the period ends. Cancel anytime in your iPhone's Settings > [your name] > Subscriptions; you keep the Team plan until the end of the period you paid for.
+- **Price and renewal.** The price and billing period are shown in the App before you buy (currently US $11.99 a month or US $99.99 a year, plus any tax). New teams get the first month free; if you don't cancel before the free month ends, the subscription starts and renews at the price shown. It renews automatically at the end of each period unless you cancel at least 24 hours before the period ends. Cancel anytime in your iPhone's Settings > [your name] > Subscriptions; you keep the Team plan until the end of the period you paid for.
 - **Billing through Apple.** Apple handles payment, and Apple's terms govern billing. Refunds are handled by Apple under its policies; we can't issue them directly.
 - **If the plan ends.** Your team's data stays. Features that need the Team plan stop working until you subscribe again: chats can still be read but not posted in, no new assistant coaches can be invited, and no new athletes can join beyond 5.
+- **First-year price.** Teams that subscribe during TracKing's first year on the App Store keep the price they subscribed at for as long as their subscription stays active. If the subscription ends, a new one is at the price at that time.
 - **Changes.** We may change Team plan features or prices. Apple will tell you about price increases as it requires.
 - **Deleting your account doesn't cancel your subscription.** Cancel it with Apple first.
 

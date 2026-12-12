@@ -193,10 +193,12 @@ description: TracKing is the track & field coaching app. Time every group from o
           <p class="lead">Plans, times and messages live together, so athletes always know what's next, and so do the people at home who ask them.</p>
           <ul>
             <li>Whole-team chats and chats for each event group</li>
-            <li>Direct messages between coaches and athletes, started by either one</li>
+            <li>A chat between each athlete and the coaching staff, for questions about a workout</li>
+            <li>Attach a workout to a message, so everyone knows which session it's about</li>
             <li>Photos and videos, like form clips from practice</li>
             <li>Announcement channels that only coaches post in</li>
             <li>Read receipts, so you know the message landed</li>
+            <li>Search, filters and pins, for coaches with a lot of chats</li>
             <li>Notifications for new messages and each new week's plan</li>
           </ul>
         </div>
@@ -253,6 +255,59 @@ description: TracKing is the track & field coaching app. Time every group from o
     </div>
   </section>
 
+  <!-- Safety -->
+  <section id="safety">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Safety</span>
+        <h2>Safe for athletes, parents, and coaches.</h2>
+        <p class="lead">High school teams, and every athlete under 18, get these protections built in.</p>
+      </div>
+      <div class="mini-grid safe-grid">
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c3 0 6 1.8 6 5.5"/></svg></div>
+          <h3>Two coaches in every chat</h3>
+          <p>Athletes message the coaching staff, never one coach alone. Chats with athletes open once a team has at least two coaches.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Messages from 5 AM to 9 PM</h3>
+          <p>Chats with athletes are open from 5 AM to 9 PM.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+          <h3>A record of every message</h3>
+          <p>Messages are kept on record. Removed messages are hidden, not erased, and the head coach can export any chat.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Parent accounts</h3>
+          <p>Parents follow their athlete's workouts, times and analytics. View only, and they can be added to their athlete's chat with the coaches.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M3 3l18 18"/></svg></div>
+          <h3>Parent controls</h3>
+          <p>A parent can turn off coach messages to their athlete. Team announcements still come through.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
+          <h3>Workout-focused</h3>
+          <p>Messages can link to the workout they're about, so chats stay on training.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+          <h3>Age-aware sign-up</h3>
+          <p>Birth year at sign-up. Athletes must be 13 or older, and athletes under 18 get these protections on every team.</p>
+        </div>
+        <div class="mini">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4h11l-1 4h6l-2 6H6"/></svg></div>
+          <h3>Report, block and removal</h3>
+          <p>Anyone can report or block a message. Coaches remove messages, and we act on reports fast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Coming soon -->
   <section class="soft" style="padding:56px 0">
     <div class="wrap reveal">
@@ -274,7 +329,7 @@ description: TracKing is the track & field coaching app. Time every group from o
       <h2>Simple pricing. Athletes are always free.</h2>
       <p class="lead">Start free with a small group. Upgrade when the whole team is on board.</p>
       <div class="billing" role="group" aria-label="Billing period">
-        <button type="button" data-billing="yearly" class="on">Yearly <span class="save">save 44%</span></button>
+        <button type="button" data-billing="yearly" class="on">Yearly <span class="save">save 30%</span></button>
         <button type="button" data-billing="monthly">Monthly</button>
       </div>
       <div class="plans">
@@ -294,20 +349,21 @@ description: TracKing is the track & field coaching app. Time every group from o
         </div>
         <div class="plan featured">
           <h3>Team</h3>
-          <div class="price"><span data-price-yearly>$99.99</span><span data-price-monthly hidden>$14.99</span> <small data-per-yearly>/ year</small><small data-per-monthly hidden>/ month</small></div>
-          <div class="price-note"><span data-note-yearly>Just $8.33 a month, billed yearly</span><span data-note-monthly hidden>Billed monthly, cancel anytime</span></div>
+          <div class="price"><span data-price-yearly>$99.99</span><span data-price-monthly hidden>$11.99</span> <small data-per-yearly>/ year</small><small data-per-monthly hidden>/ month</small></div>
+          <div class="price-note"><span data-note-yearly>Just $8.33 a month, billed yearly</span><span data-note-monthly hidden>Billed monthly, cancel anytime</span> · First 30 days free</div>
           <ul>
             <li>Everything in Free</li>
             <li>Unlimited athletes and groups</li>
             <li>Assistant coaches</li>
             <li>Analytics</li>
-            <li>Team chat, direct messages, photos and videos</li>
+            <li>Team chat with youth safety, photos and videos</li>
+            <li>Parent accounts</li>
             <li>AI plan uploads</li>
           </ul>
           <a class="btn btn-primary" href="#beta">Join the beta</a>
         </div>
       </div>
-      <p class="founding"><strong>Free during the beta.</strong> Founding coaches lock in their price for as long as they stay subscribed. Running several teams or a whole program? <a href="#contact" data-topic="Program pricing">Talk to us</a>.</p>
+      <p class="founding"><strong>Free during the beta.</strong> Teams that subscribe in TracKing's first year keep this price for life, as long as they stay subscribed. Running several teams or a whole program? <a href="#contact" data-topic="Program pricing">Talk to us</a>.</p>
     </div>
   </section>
 
@@ -337,7 +393,7 @@ description: TracKing is the track & field coaching app. Time every group from o
         </details>
         <details>
           <summary>Who can see team chats?</summary>
-          <p>Everyone in a chat can see its messages. Coaches decide who's in each chat (the whole team, an event group, or specific athletes), can make announcement channels only coaches post in, and can moderate. Anyone can report or block a message, and reports go to the team's coaches.</p>
+          <p>Everyone in a chat can see its messages. Coaches decide who's in each chat (the whole team, an event group, or specific athletes) and can make announcement channels only coaches post in. On high school teams, and for any athlete under 18, every chat includes at least two coaches, there are no one-on-one chats with a coach, and messages are kept on record. Parents can be added to their athlete's chat with the coaches. Anyone can report or block a message. <a href="#safety">See all the safety features</a>.</p>
         </details>
         <details>
           <summary>Is my team's data private?</summary>
@@ -353,7 +409,15 @@ description: TracKing is the track & field coaching app. Time every group from o
         </details>
         <details>
           <summary>How old do athletes need to be?</summary>
-          <p>13 or older. Athletes under 18 should use TracKing with a parent's or guardian's permission.</p>
+          <p>13 or older. Athletes under 18 should use TracKing with a parent's or guardian's permission. Some chat features work differently for athletes under 18 to keep them safe: they message the coaching staff instead of one coach, and chats are open from 5 AM to 9 PM.</p>
+        </details>
+        <details>
+          <summary>Can parents use TracKing?</summary>
+          <p>Yes, on the Team plan. An athlete or coach sends a parent an invite code. Parents see their athlete's workouts, times and analytics, and team announcements. Parents can't edit anything, and they can turn off coach messages to their athlete.</p>
+        </details>
+        <details>
+          <summary>What does the free trial include?</summary>
+          <p>The first 30 days of the Team plan are free, with every Team feature. It starts when the coach subscribes in the app, and you can cancel before it ends.</p>
         </details>
         <details>
           <summary>How do I delete my account?</summary>
