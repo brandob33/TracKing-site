@@ -50,7 +50,7 @@ If the coach says no, PDFs are read on the iPhone using Apple Intelligence and a
 
 We keep your data while your account exists, or until your coach deletes the team. Imported PDFs aren't kept after they're read. Backups and service logs may keep copies for a short time after deletion.
 
-On high school teams, and in chats with athletes under 18, messages are kept on record to protect athletes: removing a message hides it but keeps its text, who removed it, and when, and deleting a chat archives it. The head coach can export these records. No one on the team can delete them, and they're kept for 2 years after the team is deleted, so they can be reviewed if there's ever a safety concern or legal request; after the team is deleted, no one on the team can see them. Reports are kept the same way. Messages sent during quiet hours are stored until they go out at 5 AM, and their sender can cancel them before then. If the law requires us to report content (for example, to the National Center for Missing & Exploited Children), we keep that content and related account data for as long as the law requires, currently 1 year.
+On high school teams, and in chats with athletes under 18, messages are kept on record to protect athletes: removing a message hides it but keeps its text, who removed it, and when, and deleting a chat archives it. The head coach can export these records. No one on the team can delete them, and they're kept for 1 year after the team is deleted, so they can be reviewed if there's ever a safety concern or legal request; after the team is deleted, no one on the team can see them. Reports are kept the same way. Only TracKing's owner can open these records, and only to look into a safety concern or answer a legal request. Messages sent during quiet hours are stored until they go out at 5 AM, and their sender can cancel them before then. If the law requires us to report content (for example, to the National Center for Missing & Exploited Children), we keep that content and related account data for as long as the law requires, currently 1 year.
 
 ## Deleting your data
 
@@ -58,9 +58,13 @@ Delete your account anytime in the app: **Profile > Delete Account**. This remov
 
 - **Times your coach logged** for you stay with the team's records, without your name.
 - **Chat messages you sent** stay in the team's chats under the name you used. You can delete your own messages before deleting your account, by pressing and holding a message and choosing Delete. Deleting a message also deletes its photo or video. In chats kept on record (see above), removing a message hides it instead.
-- **If you're the head coach,** deleting your account deletes your team and its data, including every athlete's times and check-ins. Chats kept on record and reports are kept for 2 years, as described above.
+- **If you're the head coach,** deleting your account deletes your team and its data, including every athlete's times and check-ins. Chats kept on record and reports are kept for 1 year, as described above.
 
 You can also email us to ask for a copy of your data or to have it deleted.
+
+## Schools and districts
+
+TracKing doesn't sell student information, doesn't show ads or target ads to students or parents, and doesn't build profiles of students for anything other than coaching the team. A school or district can ask us to delete its team's data by emailing [brandonburnsdev@gmail.com](mailto:brandonburnsdev@gmail.com) from a school address. We'll delete it within 30 days, including records kept after a team is deleted, unless they're needed for an open safety report, a legal hold, or a report the law requires us to keep.
 
 ## This website
 
