@@ -20,7 +20,7 @@ In a chat, press and hold the message and choose **Report** or **Block**. Report
 
 ## Common questions
 
-- **Joining a team:** ask your coach for the team code, then enter it after you sign in. Some teams need a coach to approve you first.
+- **Joining a team:** tap the invite link your coach sent, or ask for the team code and enter it after you sign in. Some teams need a coach to approve you first. Links stop working when the code expires or your coach makes a new one.
 - **Times you can't change:** times your coach logged can only be changed by a coach.
 - **Deleting your account:** open TracKing and go to **Profile > Delete Account**. If you're the head coach, this also deletes your team.
 

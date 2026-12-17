@@ -1,0 +1,43 @@
+---
+layout: default
+title: Join a team on TracKing
+permalink: /join/
+---
+
+<h1 id="join-title">Join your team on TracKing</h1>
+<p class="lead" id="join-lead">You've been invited to a team on TracKing.</p>
+
+<div id="join-code-box" hidden>
+  <p>Your code:</p>
+  <p><strong id="join-code" style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 2rem; letter-spacing: 0.15em;"></strong></p>
+</div>
+
+<ol>
+  <li>Get TracKing on your iPhone. During the beta, open the TestFlight invite your coach sent you.</li>
+  <li>Come back to this page and tap the link again, or open TracKing and enter the code after you sign in.</li>
+  <li id="join-approval-step">Some teams need a coach to approve you. You'll see the team's plan as soon as they do.</li>
+</ol>
+
+<p><a class="btn btn-primary" href="https://apps.apple.com/app/id6846575714">Get TracKing</a></p>
+
+<p>Links stop working when a coach makes a new code or the code expires. If yours doesn't work, ask your coach for a new one.</p>
+
+<script>
+  (function () {
+    var params = new URLSearchParams(window.location.search);
+    var kinds = {
+      team: { title: "Join your team on TracKing", lead: "Your coach invited you to join the team." },
+      coach: { title: "Coach your team on TracKing", lead: "Your head coach invited you to coach on TracKing. Sign up as a coach, then choose Join as Coach." },
+      parent: { title: "Follow your athlete on TracKing", lead: "You've been invited to follow your athlete on TracKing. Sign up as a parent." }
+    };
+    var kind = params.has("coach") ? "coach" : params.has("parent") ? "parent" : "team";
+    var code = (params.get(kind === "team" ? "code" : kind) || "").replace(/[^A-Za-z0-9]/g, "").toUpperCase().slice(0, 12);
+    document.getElementById("join-title").textContent = kinds[kind].title;
+    document.getElementById("join-lead").textContent = kinds[kind].lead;
+    if (kind !== "team") document.getElementById("join-approval-step").hidden = true;
+    if (code) {
+      document.getElementById("join-code").textContent = code;
+      document.getElementById("join-code-box").hidden = false;
+    }
+  })();
+</script>
