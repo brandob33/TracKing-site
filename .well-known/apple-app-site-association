@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PTZC8ZV58F.BurnsDev.TracKing"],
+        "components": [
+          { "/": "/join/*", "comment": "Team, coach, and parent invite links" }
+        ]
+      }
+    ]
+  }
+}
