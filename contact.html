@@ -1,0 +1,43 @@
+---
+layout: wide
+title: Contact
+permalink: /contact/
+description: Book a 15-minute demo, ask a question or tell us what your team needs.
+---
+  <!-- Contact -->
+  <section>
+    <div class="wrap form-grid reveal">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h1>Questions? Want a walkthrough?</h1>
+        <p class="lead">Book a 15-minute demo, ask a question, or tell us what your team needs. TracKing is made by Brandon Burns at BurnsDev, and every message gets read.</p>
+        <ul class="contact-list">
+          <li><b>Email</b><a href="mailto:brandonburnsdev@gmail.com">brandonburnsdev@gmail.com</a></li>
+          <li><b>Demo</b><a href="/contact/" data-topic="Book a 15-minute demo">Book a 15-minute demo</a></li>
+          <li><b>Help</b><a href="/support/">Support and common questions</a></li>
+        </ul>
+      </div>
+      <form action="https://formsubmit.co/brandonburnsdev@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="TracKing website message">
+        <input type="hidden" name="_next" value="https://trackingreps.com/thanks/">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row">
+          <div><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required></div>
+          <div><label for="c-email">Email</label><input id="c-email" type="email" name="email" autocomplete="email" required></div>
+        </div>
+        <div class="row">
+          <div><label for="c-team">School or club</label><input id="c-team" name="school_or_club" autocomplete="organization"></div>
+          <div>
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>Book a 15-minute demo</option><option>Question</option><option>Support</option><option>Program pricing</option><option>Partnership or press</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+        <label for="c-msg">Message</label>
+        <textarea id="c-msg" name="message" required></textarea>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
