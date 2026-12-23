@@ -1,4 +1,4 @@
-// TracKing site: header, menu, reveal-on-scroll, pricing toggle, demo clocks, contact topics.
+// TracKing site: header, menu, reveal-on-scroll, pricing toggle, contact topics.
 (function () {
   var header = document.querySelector(".site-header");
   var onScroll = function () { if (header) header.classList.toggle("scrolled", window.scrollY > 8); };
@@ -49,37 +49,4 @@
       if (select) select.value = a.getAttribute("data-topic");
     });
   });
-
-  // Hero phone: running clocks and a rest countdown
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce) return;
-  var fmtRun = function (s) {
-    var m = Math.floor(s / 60), r = s - m * 60;
-    var whole = Math.floor(r), tenth = Math.floor((r - whole) * 10);
-    var secs = m > 0 ? (whole < 10 ? "0" : "") + whole : String(whole);
-    return (m > 0 ? m + ":" : "") + secs + "<small>." + tenth + "</small>";
-  };
-  var fmtRest = function (s) { var m = Math.floor(s / 60), r = s % 60; return m + ":" + (r < 10 ? "0" : "") + r; };
-  var runners = Array.prototype.map.call(document.querySelectorAll("[data-run]"), function (el) {
-    return { el: el, start: parseFloat(el.getAttribute("data-run")) };
-  });
-  var rest = document.querySelector("[data-rest]");
-  var restBar = document.querySelector(".restbar i");
-  var restTotal = 180, restLeft = rest ? parseInt(rest.getAttribute("data-rest"), 10) : 0;
-  var t0 = performance.now();
-  setInterval(function () {
-    var dt = (performance.now() - t0) / 1000;
-    runners.forEach(function (r) {
-      var s = r.start + (dt % 25); // loop so the demo never runs away
-      r.el.innerHTML = fmtRun(s);
-    });
-  }, 100);
-  if (rest) {
-    setInterval(function () {
-      restLeft = restLeft <= 0 ? restTotal : restLeft - 1;
-      rest.textContent = fmtRest(restLeft);
-      if (restBar) restBar.style.width = (restLeft / restTotal * 100) + "%";
-    }, 1000);
-    if (restBar) restBar.style.width = (restLeft / restTotal * 100) + "%";
-  }
 })();
