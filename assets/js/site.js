@@ -1,4 +1,4 @@
-// TracKing site: header, menu, reveal-on-scroll, pricing toggle, contact topics.
+// TracKing site: header, menu, reveal-on-scroll, pricing toggle, contact topics, demo video.
 (function () {
   var header = document.querySelector(".site-header");
   var onScroll = function () { if (header) header.classList.toggle("scrolled", window.scrollY > 8); };
@@ -42,11 +42,24 @@
     });
   });
 
-  // Contact links that pick a topic
+  // Contact links that pick a topic, on the page or in the address (/contact/?topic=...)
+  var pickTopic = function (topic) {
+    var select = document.getElementById("c-topic");
+    if (!select || !topic) return;
+    Array.prototype.forEach.call(select.options, function (o) { if (o.text === topic) select.value = topic; });
+  };
+  pickTopic(new URLSearchParams(window.location.search).get("topic"));
   document.querySelectorAll("[data-topic]").forEach(function (a) {
-    a.addEventListener("click", function () {
-      var select = document.getElementById("c-topic");
-      if (select) select.value = a.getAttribute("data-topic");
-    });
+    a.addEventListener("click", function () { pickTopic(a.getAttribute("data-topic")); });
   });
+
+  // Demo video: plays while it's on screen, unless the visitor prefers less motion
+  var demo = document.querySelector("[data-demo]");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (demo && !reduce && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { var p = demo.play(); if (p) p.catch(function () {}); }
+      else demo.pause();
+    }, { threshold: 0.4 }).observe(demo);
+  }
 })();
