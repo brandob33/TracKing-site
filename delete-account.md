@@ -30,6 +30,6 @@ You can delete your account at any time, right in the app. It takes less than a 
 
 ## Can't open the app?
 
-Email [brandonburnsdev@gmail.com](mailto:brandonburnsdev@gmail.com?subject=Delete%20my%20TracKing%20account) from the address on your account and we'll delete it for you. You can also ask for a copy of your data.
+Email [brandonburnsdev@gmail.com](mailto:brandonburnsdev@gmail.com?subject=Delete%20my%20TracKing%20account) from the address on your account (or tell us the phone number you sign in with) and we'll delete it for you. You can also ask for a copy of your data.
 
 See our [Privacy Policy](/privacy/) for more.

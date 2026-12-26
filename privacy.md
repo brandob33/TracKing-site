@@ -6,13 +6,13 @@ permalink: /privacy/
 
 # TracKing Privacy Policy
 
-**Effective date:** December 12, 2026
+**Effective date:** December 24, 2026
 
 TracKing helps track and field coaches plan workouts and time their athletes, and helps athletes see their plan and log their own training. This policy explains what TracKing collects, why, who can see it, and what you can do about it. TracKing is made by Brandon Burns, doing business as BurnsDev ("we," "us").
 
 ## What we collect
 
-- **Account details:** your name, email address, birthday, whether you're a coach, an athlete, or a parent, and how you sign in (Apple, Google, or email). If you use Sign in with Apple and hide your email, we only see Apple's relay address.
+- **Account details:** your name, email address or phone number (whichever you sign up with), birthday, whether you're a coach, an athlete, or a parent, and how you sign in (Apple, Google, email, or phone). If you use Sign in with Apple and hide your email, we only see Apple's relay address.
 - **Team details:** the team you coach or belong to, the team's level (high school, college, or personal training), the event and gender groups your coach puts you in, and, for coaches, the permissions the head coach gives you.
 - **Training data:** workout plans, warm-ups, and the times logged for each rep, including who logged them and how they were timed (coach stopwatch, self-timed, or typed in).
 - **Check-ins:** after a workout, athletes can say how they feel and how sore they are (each from 1 to 10) and leave a note for their coach.
@@ -37,7 +37,7 @@ Only to run the app: signing you in, checking your age (to keep out children und
 - **Parents** who join with an invite (one parent account can follow brothers and sisters on the same team) see their athlete's plan, times, check-in scores (not the note to the coach), and analytics, the team's announcements for their athlete's groups, and their athlete's coaches chat if they were added to it. They don't see group chats or other athletes' data, and they can't change anything.
 - **Teammates** see your name and the messages, photos, and videos you send in chats they're in. They don't see your times or check-ins.
 - **You** see your own times and check-ins, your team's plan, and the chats you're in.
-- **Service providers:** we store data with Google Firebase (Authentication, Cloud Firestore, Cloud Storage for chat photos and videos, Cloud Functions, and Cloud Messaging for notifications). Apple delivers notifications to your iPhone. Google and Apple process this data for us under their terms.
+- **Service providers:** we store data with Google Firebase (Authentication, Cloud Firestore, Cloud Storage for chat photos and videos, Cloud Functions, and Cloud Messaging for notifications). Apple delivers notifications to your iPhone. Google and Apple process this data for us under their terms. If you sign in with a phone number, Google texts you the code and also uses your number to prevent spam and abuse.
 - **Legal reasons:** we may share information if the law requires it, or to protect someone's safety.
 
 ## AI import
